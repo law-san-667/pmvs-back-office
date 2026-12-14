@@ -1,5 +1,6 @@
 import { adminRouter } from "./_procedures/admin";
 import { authRouter } from "./_procedures/auth";
+import { b2bRouter } from "./_procedures/b2b";
 import { businessesRouter } from "./_procedures/businesses";
 import { catalogRouter } from "./_procedures/catalog";
 import { classifiedsRouter } from "./_procedures/classifieds";
@@ -34,6 +35,7 @@ export const appRouter = createTRPCRouter({
   advertising: advertisingRouter,
   admin: adminRouter,
   auth: authRouter,
+  b2b: b2bRouter,
   businesses: businessesRouter,
   catalog: catalogRouter,
   classifieds: classifiedsRouter,

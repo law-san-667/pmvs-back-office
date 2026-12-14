@@ -26,6 +26,7 @@ import {
   ChartNoAxesColumnIcon,
     AwardIcon,
     BanknoteIcon,
+    CalendarCheckIcon,
     Building2Icon,
     CircleHelpIcon,
     CreditCardIcon,
@@ -196,6 +197,11 @@ const adminItems: NavItem[] = [
     icon: <HandshakeIcon />,
   },
   {
+    key: "admin.b2b",
+    url: "/dashboard/admin/b2b",
+    icon: <CalendarCheckIcon />,
+  },
+  {
     key: "admin.tenders",
     url: "/dashboard/admin/tenders",
     icon: <GavelIcon />,
@@ -349,6 +355,11 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               key: "admin.classifiedContacts",
               url: "/dashboard/admin/classified-contacts",
               icon: <HandshakeIcon />,
+            },
+            {
+              key: "admin.b2b",
+              url: "/dashboard/admin/b2b",
+              icon: <CalendarCheckIcon />,
             },
             {
               key: "admin.advertising",

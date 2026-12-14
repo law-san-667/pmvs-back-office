@@ -1,0 +1,161 @@
+{
+  "title": "B2B meetings",
+  "subtitle": "Permanent, free business exchange",
+  "profilesDescription": "Cooperation profiles are visible to members once published. Pending profiles come first.",
+  "meetingsDescription": "Bilateral meetings between members. You can cancel a requested or confirmed meeting; both parties are notified.",
+  "tabs": {
+    "label": "B2B meetings sections",
+    "profiles": "Cooperation profiles",
+    "meetings": "Meetings"
+  },
+  "withCount": "{label} ({count})",
+  "failed": "The action failed.",
+  "updated": "updated {date}",
+  "tiles": {
+    "published": "Published profiles",
+    "publishedHint": "{total, plural, one {# profile in total} other {# profiles in total}}",
+    "pending": "Awaiting approval",
+    "pendingHint": "Rejected: {rejected} · Suspended: {suspended}",
+    "upcoming": "Upcoming confirmed meetings",
+    "upcomingHint": "{count, plural, =0 {No request awaiting an answer} one {# request awaiting an answer} other {# requests awaiting an answer}}",
+    "openSlots": "Open slots",
+    "openSlotsHint": "Opened by members, upcoming",
+    "rate": "Confirmation rate",
+    "rateValue": "{rate}%",
+    "rateHint": "Confirmed out of answered requests",
+    "noRate": "No answer yet"
+  },
+  "byStatus": "Meetings by status",
+  "byPartnership": "Meetings by partnership type",
+  "queue": {
+    "PENDING": "Pending",
+    "PUBLISHED": "Published",
+    "REJECTED": "Rejected",
+    "SUSPENDED": "Suspended",
+    "ALL": "All"
+  },
+  "profileStatus": {
+    "PENDING": "Awaiting approval",
+    "PUBLISHED": "Published",
+    "REJECTED": "Rejected",
+    "SUSPENDED": "Suspended"
+  },
+  "pendingShort": "Pending",
+  "meetingStatus": {
+    "ALL": "All statuses",
+    "REQUESTED": "Requested",
+    "CONFIRMED": "Confirmed",
+    "DECLINED": "Declined",
+    "CANCELLED": "Cancelled",
+    "EXPIRED": "Expired"
+  },
+  "partnership": {
+    "COMMERCIAL": "Commercial partnership",
+    "TECHNICAL": "Technical partnership",
+    "FINANCIAL": "Financial partnership",
+    "PUBLIC_PRIVATE": "Public-private partnership",
+    "OTHER": "Other"
+  },
+  "partnershipOther": "Other: {detail}",
+  "search": "Company, representative, sector…",
+  "columns": {
+    "company": "Company",
+    "member": "Member",
+    "countrySector": "Country and sector",
+    "partnership": "Partnerships",
+    "status": "Status",
+    "meetings": "Meetings",
+    "dates": "Dates",
+    "actions": "Actions"
+  },
+  "loading": "Loading profiles…",
+  "empty": "No profiles.",
+  "emptyPending": "No profile awaiting approval.",
+  "createdOn": "created {date}",
+  "view": "View profile",
+  "actionsFor": "Actions for {name}",
+  "actions": {
+    "publish": "Publish",
+    "reject": "Reject",
+    "suspend": "Suspend",
+    "republish": "Republish",
+    "cancel": "Cancel",
+    "back": "Back",
+    "sending": "Sending…"
+  },
+  "toasts": {
+    "PUBLISHED": "Profile published.",
+    "REJECTED": "Profile rejected.",
+    "SUSPENDED": "Profile suspended."
+  },
+  "fields": {
+    "moderationReason": "Reason for the last decision",
+    "offer": "What the company offers",
+    "request": "What the company is looking for",
+    "contact": "Contact details",
+    "representative": "Representative",
+    "member": "Member account",
+    "address": "Address",
+    "poBox": "PO box",
+    "phone": "Phone",
+    "email": "E-mail",
+    "location": "Location",
+    "sector": "Line of activity",
+    "categories": "Categories",
+    "partnership": "Partnerships sought",
+    "shop": "Linked shop",
+    "openShop": "View the supplier page",
+    "freeSlots": "Open slots",
+    "meetings": "Meetings",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "publishedAt": "Published"
+  },
+  "reasonDialog": {
+    "REJECTED": {
+      "title": "Reject the profile",
+      "description": "The profile of “{name}” will not be visible to members. The member receives the reason and can correct the profile."
+    },
+    "SUSPENDED": {
+      "title": "Suspend the profile",
+      "description": "The profile of “{name}” is removed from the business exchange and can no longer be edited by the member."
+    },
+    "suspendWarning": "This member's upcoming requested or confirmed meetings will be cancelled and the other parties notified.",
+    "reason": "Reason (required, sent to the member)",
+    "placeholder": "Explain the decision to the member…"
+  },
+  "meetings": {
+    "scope": {
+      "label": "Period",
+      "all": "All dates",
+      "upcoming": "Upcoming",
+      "past": "Past"
+    },
+    "filterStatus": "Filter by status",
+    "columns": {
+      "parties": "Requester → invitee",
+      "date": "Date and time (local time)",
+      "duration": "Duration",
+      "partnership": "Partnership",
+      "status": "Status",
+      "message": "Message",
+      "actions": "Actions"
+    },
+    "duration": "{minutes} min",
+    "loading": "Loading meetings…",
+    "empty": "No meetings.",
+    "response": "Answer: {message}",
+    "cancellation": "Cancellation reason: {reason}",
+    "room": "Online room",
+    "cancelFor": "Cancel the meeting between {requester} and {invitee}",
+    "cancelled": "Meeting cancelled.",
+    "cancelDialog": {
+      "title": "Cancel this meeting?",
+      "description": "The meeting between “{requester}” and “{invitee}” on {date} will be cancelled. Both parties are notified and the slot is freed.",
+      "reason": "Reason (optional, sent to both parties)",
+      "placeholder": "Cancelled by the administration.",
+      "keep": "Keep the meeting",
+      "confirm": "Cancel the meeting"
+    }
+  }
+}

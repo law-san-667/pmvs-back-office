@@ -1,0 +1,161 @@
+{
+  "title": "Rencontres B2B",
+  "subtitle": "Bourse des affaires permanente et gratuite",
+  "profilesDescription": "Les profils de coopération sont visibles des membres une fois publiés. Les profils en attente apparaissent en premier.",
+  "meetingsDescription": "Les rendez-vous bilatéraux entre membres. Vous pouvez annuler un rendez-vous demandé ou confirmé ; les deux parties sont prévenues.",
+  "tabs": {
+    "label": "Sections des Rencontres B2B",
+    "profiles": "Profils de coopération",
+    "meetings": "Rendez-vous"
+  },
+  "withCount": "{label} ({count})",
+  "failed": "L'action a échoué.",
+  "updated": "modifié le {date}",
+  "tiles": {
+    "published": "Profils publiés",
+    "publishedHint": "{total, plural, one {# profil au total} other {# profils au total}}",
+    "pending": "En attente de validation",
+    "pendingHint": "Refusés : {rejected} · Suspendus : {suspended}",
+    "upcoming": "Rendez-vous confirmés à venir",
+    "upcomingHint": "{count, plural, =0 {Aucune demande en attente de réponse} one {# demande en attente de réponse} other {# demandes en attente de réponse}}",
+    "openSlots": "Créneaux libres",
+    "openSlotsHint": "Ouverts par les membres, à venir",
+    "rate": "Taux de confirmation",
+    "rateValue": "{rate} %",
+    "rateHint": "Confirmés sur les demandes ayant reçu une réponse",
+    "noRate": "Aucune réponse pour l'instant"
+  },
+  "byStatus": "Rendez-vous par statut",
+  "byPartnership": "Rendez-vous par type de partenariat",
+  "queue": {
+    "PENDING": "En attente",
+    "PUBLISHED": "Publiés",
+    "REJECTED": "Refusés",
+    "SUSPENDED": "Suspendus",
+    "ALL": "Tous"
+  },
+  "profileStatus": {
+    "PENDING": "En attente de validation",
+    "PUBLISHED": "Publié",
+    "REJECTED": "Refusé",
+    "SUSPENDED": "Suspendu"
+  },
+  "pendingShort": "En attente",
+  "meetingStatus": {
+    "ALL": "Tous les statuts",
+    "REQUESTED": "Demandé",
+    "CONFIRMED": "Confirmé",
+    "DECLINED": "Refusé",
+    "CANCELLED": "Annulé",
+    "EXPIRED": "Expiré"
+  },
+  "partnership": {
+    "COMMERCIAL": "Partenariat commercial",
+    "TECHNICAL": "Partenariat technique",
+    "FINANCIAL": "Partenariat financier",
+    "PUBLIC_PRIVATE": "Partenariat public-privé",
+    "OTHER": "Autre"
+  },
+  "partnershipOther": "Autre : {detail}",
+  "search": "Entreprise, représentant, secteur…",
+  "columns": {
+    "company": "Entreprise",
+    "member": "Membre",
+    "countrySector": "Pays et secteur",
+    "partnership": "Partenariats",
+    "status": "Statut",
+    "meetings": "Rendez-vous",
+    "dates": "Dates",
+    "actions": "Actions"
+  },
+  "loading": "Chargement des profils…",
+  "empty": "Aucun profil.",
+  "emptyPending": "Aucun profil en attente de validation.",
+  "createdOn": "créé le {date}",
+  "view": "Voir le profil",
+  "actionsFor": "Actions pour {name}",
+  "actions": {
+    "publish": "Publier",
+    "reject": "Refuser",
+    "suspend": "Suspendre",
+    "republish": "Republier",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "sending": "Envoi…"
+  },
+  "toasts": {
+    "PUBLISHED": "Profil publié.",
+    "REJECTED": "Profil refusé.",
+    "SUSPENDED": "Profil suspendu."
+  },
+  "fields": {
+    "moderationReason": "Motif de la dernière décision",
+    "offer": "Ce que l'entreprise propose",
+    "request": "Ce que l'entreprise recherche",
+    "contact": "Coordonnées",
+    "representative": "Représentant",
+    "member": "Compte membre",
+    "address": "Adresse",
+    "poBox": "Boîte postale",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "location": "Localisation",
+    "sector": "Secteur d'activité",
+    "categories": "Catégories",
+    "partnership": "Partenariats recherchés",
+    "shop": "Boutique liée",
+    "openShop": "Voir la fiche fournisseur",
+    "freeSlots": "Créneaux libres",
+    "meetings": "Rendez-vous",
+    "createdAt": "Créé le",
+    "updatedAt": "Modifié le",
+    "publishedAt": "Publié le"
+  },
+  "reasonDialog": {
+    "REJECTED": {
+      "title": "Refuser le profil",
+      "description": "Le profil de « {name} » ne sera pas visible des membres. Le membre reçoit le motif et peut corriger son profil."
+    },
+    "SUSPENDED": {
+      "title": "Suspendre le profil",
+      "description": "Le profil de « {name} » est retiré de la bourse des affaires et ne peut plus être modifié par le membre."
+    },
+    "suspendWarning": "Les rendez-vous demandés ou confirmés à venir de ce membre seront annulés et les autres parties prévenues.",
+    "reason": "Motif (obligatoire, envoyé au membre)",
+    "placeholder": "Expliquez la décision au membre…"
+  },
+  "meetings": {
+    "scope": {
+      "label": "Période",
+      "all": "Toutes les dates",
+      "upcoming": "À venir",
+      "past": "Passés"
+    },
+    "filterStatus": "Filtrer par statut",
+    "columns": {
+      "parties": "Demandeur → invité",
+      "date": "Date et heure (heure locale)",
+      "duration": "Durée",
+      "partnership": "Partenariat",
+      "status": "Statut",
+      "message": "Message",
+      "actions": "Actions"
+    },
+    "duration": "{minutes} min",
+    "loading": "Chargement des rendez-vous…",
+    "empty": "Aucun rendez-vous.",
+    "response": "Réponse : {message}",
+    "cancellation": "Motif d'annulation : {reason}",
+    "room": "Salle en ligne",
+    "cancelFor": "Annuler le rendez-vous entre {requester} et {invitee}",
+    "cancelled": "Rendez-vous annulé.",
+    "cancelDialog": {
+      "title": "Annuler ce rendez-vous ?",
+      "description": "Le rendez-vous entre « {requester} » et « {invitee} » du {date} sera annulé. Les deux parties sont prévenues et le créneau est libéré.",
+      "reason": "Motif (facultatif, envoyé aux deux parties)",
+      "placeholder": "Annulé par l'administration.",
+      "keep": "Garder le rendez-vous",
+      "confirm": "Annuler le rendez-vous"
+    }
+  }
+}

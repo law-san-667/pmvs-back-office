@@ -57,7 +57,8 @@
       "monitoring": "Supervision",
       "diagnostics": "Diagnostic",
       "settings": "Paramètres",
-      "classifiedContacts": "Mises en relation"
+      "classifiedContacts": "Mises en relation",
+      "b2b": "Rencontres B2B"
     }
   },
   "header": {

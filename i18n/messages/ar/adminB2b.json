@@ -1,0 +1,161 @@
+{
+  "title": "لقاءات الأعمال الثنائية",
+  "subtitle": "بورصة أعمال دائمة ومجانية",
+  "profilesDescription": "تظهر ملفات التعاون للأعضاء بعد نشرها. تظهر الملفات قيد الانتظار أولاً.",
+  "meetingsDescription": "المواعيد الثنائية بين الأعضاء. يمكنك إلغاء موعد مطلوب أو مؤكد، ويتم إخطار الطرفين.",
+  "tabs": {
+    "label": "أقسام لقاءات الأعمال الثنائية",
+    "profiles": "ملفات التعاون",
+    "meetings": "المواعيد"
+  },
+  "withCount": "{label} ({count})",
+  "failed": "فشل الإجراء.",
+  "updated": "عُدّل في {date}",
+  "tiles": {
+    "published": "الملفات المنشورة",
+    "publishedHint": "{total, plural, zero {لا توجد ملفات} one {ملف واحد إجمالاً} two {ملفان إجمالاً} few {# ملفات إجمالاً} many {# ملفاً إجمالاً} other {# ملف إجمالاً}}",
+    "pending": "في انتظار المصادقة",
+    "pendingHint": "المرفوضة: {rejected} · المعلّقة: {suspended}",
+    "upcoming": "المواعيد المؤكدة القادمة",
+    "upcomingHint": "{count, plural, =0 {لا توجد طلبات بانتظار الرد} zero {لا توجد طلبات بانتظار الرد} one {طلب واحد بانتظار الرد} two {طلبان بانتظار الرد} few {# طلبات بانتظار الرد} many {# طلباً بانتظار الرد} other {# طلب بانتظار الرد}}",
+    "openSlots": "الفترات المتاحة",
+    "openSlotsHint": "التي فتحها الأعضاء، القادمة",
+    "rate": "نسبة التأكيد",
+    "rateValue": "{rate}٪",
+    "rateHint": "المؤكدة من بين الطلبات التي تلقت رداً",
+    "noRate": "لا توجد ردود حتى الآن"
+  },
+  "byStatus": "المواعيد حسب الحالة",
+  "byPartnership": "المواعيد حسب نوع الشراكة",
+  "queue": {
+    "PENDING": "قيد الانتظار",
+    "PUBLISHED": "المنشورة",
+    "REJECTED": "المرفوضة",
+    "SUSPENDED": "المعلّقة",
+    "ALL": "الكل"
+  },
+  "profileStatus": {
+    "PENDING": "في انتظار المصادقة",
+    "PUBLISHED": "منشور",
+    "REJECTED": "مرفوض",
+    "SUSPENDED": "معلّق"
+  },
+  "pendingShort": "قيد الانتظار",
+  "meetingStatus": {
+    "ALL": "كل الحالات",
+    "REQUESTED": "مطلوب",
+    "CONFIRMED": "مؤكد",
+    "DECLINED": "مرفوض",
+    "CANCELLED": "ملغى",
+    "EXPIRED": "منتهي الصلاحية"
+  },
+  "partnership": {
+    "COMMERCIAL": "شراكة تجارية",
+    "TECHNICAL": "شراكة تقنية",
+    "FINANCIAL": "شراكة مالية",
+    "PUBLIC_PRIVATE": "شراكة بين القطاعين العام والخاص",
+    "OTHER": "أخرى"
+  },
+  "partnershipOther": "أخرى: {detail}",
+  "search": "الشركة، الممثل، القطاع…",
+  "columns": {
+    "company": "الشركة",
+    "member": "العضو",
+    "countrySector": "البلد والقطاع",
+    "partnership": "الشراكات",
+    "status": "الحالة",
+    "meetings": "المواعيد",
+    "dates": "التواريخ",
+    "actions": "الإجراءات"
+  },
+  "loading": "جارٍ تحميل الملفات…",
+  "empty": "لا توجد ملفات.",
+  "emptyPending": "لا توجد ملفات في انتظار المصادقة.",
+  "createdOn": "أُنشئ في {date}",
+  "view": "عرض الملف",
+  "actionsFor": "إجراءات {name}",
+  "actions": {
+    "publish": "نشر",
+    "reject": "رفض",
+    "suspend": "تعليق",
+    "republish": "إعادة النشر",
+    "cancel": "إلغاء",
+    "back": "رجوع",
+    "sending": "جارٍ الإرسال…"
+  },
+  "toasts": {
+    "PUBLISHED": "تم نشر الملف.",
+    "REJECTED": "تم رفض الملف.",
+    "SUSPENDED": "تم تعليق الملف."
+  },
+  "fields": {
+    "moderationReason": "سبب آخر قرار",
+    "offer": "ما تعرضه الشركة",
+    "request": "ما تبحث عنه الشركة",
+    "contact": "بيانات الاتصال",
+    "representative": "الممثل",
+    "member": "حساب العضو",
+    "address": "العنوان",
+    "poBox": "صندوق البريد",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "location": "الموقع",
+    "sector": "مجال النشاط",
+    "categories": "الفئات",
+    "partnership": "الشراكات المطلوبة",
+    "shop": "المتجر المرتبط",
+    "openShop": "عرض صفحة المورد",
+    "freeSlots": "الفترات المتاحة",
+    "meetings": "المواعيد",
+    "createdAt": "تاريخ الإنشاء",
+    "updatedAt": "تاريخ التعديل",
+    "publishedAt": "تاريخ النشر"
+  },
+  "reasonDialog": {
+    "REJECTED": {
+      "title": "رفض الملف",
+      "description": "لن يظهر ملف «{name}» للأعضاء. يتلقى العضو سبب الرفض ويمكنه تصحيح ملفه."
+    },
+    "SUSPENDED": {
+      "title": "تعليق الملف",
+      "description": "يُسحب ملف «{name}» من بورصة الأعمال ولا يمكن للعضو تعديله بعد ذلك."
+    },
+    "suspendWarning": "ستُلغى المواعيد القادمة المطلوبة أو المؤكدة لهذا العضو ويُخطر الأطراف الأخرى.",
+    "reason": "السبب (إلزامي، يُرسل إلى العضو)",
+    "placeholder": "اشرح القرار للعضو…"
+  },
+  "meetings": {
+    "scope": {
+      "label": "الفترة",
+      "all": "كل التواريخ",
+      "upcoming": "القادمة",
+      "past": "السابقة"
+    },
+    "filterStatus": "التصفية حسب الحالة",
+    "columns": {
+      "parties": "الطالب ← المدعو",
+      "date": "التاريخ والوقت (بالتوقيت المحلي)",
+      "duration": "المدة",
+      "partnership": "الشراكة",
+      "status": "الحالة",
+      "message": "الرسالة",
+      "actions": "الإجراءات"
+    },
+    "duration": "{minutes} دقيقة",
+    "loading": "جارٍ تحميل المواعيد…",
+    "empty": "لا توجد مواعيد.",
+    "response": "الرد: {message}",
+    "cancellation": "سبب الإلغاء: {reason}",
+    "room": "القاعة الافتراضية",
+    "cancelFor": "إلغاء الموعد بين {requester} و{invitee}",
+    "cancelled": "تم إلغاء الموعد.",
+    "cancelDialog": {
+      "title": "إلغاء هذا الموعد؟",
+      "description": "سيُلغى الموعد بين «{requester}» و«{invitee}» بتاريخ {date}. يُخطر الطرفان وتُحرَّر الفترة.",
+      "reason": "السبب (اختياري، يُرسل إلى الطرفين)",
+      "placeholder": "أُلغي من قبل الإدارة.",
+      "keep": "الإبقاء على الموعد",
+      "confirm": "إلغاء الموعد"
+    }
+  }
+}

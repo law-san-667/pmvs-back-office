@@ -57,7 +57,8 @@
       "monitoring": "Monitoring",
       "diagnostics": "Diagnostics",
       "settings": "Settings",
-      "classifiedContacts": "Business contacts"
+      "classifiedContacts": "Business contacts",
+      "b2b": "B2B meetings"
     }
   },
   "header": {

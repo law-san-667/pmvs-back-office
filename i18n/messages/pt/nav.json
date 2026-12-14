@@ -57,7 +57,8 @@
       "monitoring": "Supervisão",
       "diagnostics": "Diagnóstico",
       "settings": "Definições",
-      "classifiedContacts": "Contactos comerciais"
+      "classifiedContacts": "Contactos comerciais",
+      "b2b": "Encontros B2B"
     }
   },
   "header": {
