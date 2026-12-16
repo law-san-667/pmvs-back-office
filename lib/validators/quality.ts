@@ -13,6 +13,12 @@ export const qualityThresholdsInputSchema = z.object({
   minOnTimeShippingRate: percent,
   minStockPerProduct: z.coerce.number().int().min(0).max(100_000),
   evaluationWindowDays: z.coerce.number().int().min(7).max(365),
+  minSuccessfulOrders: z.coerce.number().int().min(0).max(100_000),
+  minTrackingRate: percent,
+  maxResponseHours: z.coerce.number().int().min(1).max(720),
+  maxCancellations: z.coerce.number().int().min(0).max(10_000),
+  cancellationPeriodDays: z.coerce.number().int().min(1).max(365),
+  stockOutLevelPercent: percent,
 });
 
 export const businessEvaluationInputSchema = z.object({

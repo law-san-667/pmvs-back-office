@@ -119,7 +119,9 @@
     "units": {
       "percent": "%",
       "days": "dias",
-      "units": "unidades"
+      "units": "unidades",
+      "hours": "horas",
+      "orders": "encomendas"
     },
     "fields": {
       "maxNegativeFeedbackRate": {
@@ -157,6 +159,30 @@
       "evaluationWindowDays": {
         "label": "Janela de avaliação",
         "hint": "Período sobre o qual os indicadores são calculados."
+      },
+      "minSuccessfulOrders": {
+        "label": "Encomendas processadas com sucesso",
+        "hint": "Encomendas entregues e mantidas desde a abertura da loja."
+      },
+      "minTrackingRate": {
+        "label": "Utilização do rastreio de encomendas",
+        "hint": "Encomendas expedidas com número de rastreio."
+      },
+      "maxResponseHours": {
+        "label": "Prazo máximo de resposta",
+        "hint": "Prazo mediano da primeira resposta do fornecedor a um comprador."
+      },
+      "maxCancellations": {
+        "label": "Máximo de cancelamentos e reembolsos",
+        "hint": "Acima disso, a administração é alertada para decidir o encerramento da loja."
+      },
+      "cancellationPeriodDays": {
+        "label": "Período de contagem dos cancelamentos",
+        "hint": "Período em que os cancelamentos e reembolsos são contados."
+      },
+      "stockOutLevelPercent": {
+        "label": "Limiar de rutura de stock",
+        "hint": "Um produto está em rutura abaixo desta parte do stock mínimo."
       }
     }
   },

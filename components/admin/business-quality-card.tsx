@@ -45,6 +45,7 @@ const formatKpiValue = (t: Translate, kpi: QualityKpi) => {
   if (kpi.unit === "percent")
     return t("qualityCard.units.percent", { value: kpi.value });
   if (kpi.unit === "days") return t("qualityCard.units.days", { value: kpi.value });
+  if (kpi.unit === "hours") return t("qualityCard.units.hours", { value: kpi.value });
   return String(kpi.value);
 };
 
@@ -55,6 +56,8 @@ const formatKpiThreshold = (t: Translate, kpi: QualityKpi) => {
     return `${sign} ${t("qualityCard.units.percent", { value: kpi.threshold })}`;
   if (kpi.unit === "days")
     return `${sign} ${t("qualityCard.units.days", { value: kpi.threshold })}`;
+  if (kpi.unit === "hours")
+    return `${sign} ${t("qualityCard.units.hours", { value: kpi.threshold })}`;
   return `${sign} ${kpi.threshold}`;
 };
 
@@ -85,7 +88,8 @@ const describeKpiDetails = (t: Translate, kpi: QualityKpi) => {
           d.stockOutRate === null || d.stockOutRate === undefined
             ? "—"
             : t("qualityCard.units.percent", { value: d.stockOutRate }),
-        listings: d.soldOutListings ?? 0,
+        listings: d.outOfStockListings ?? 0,
+        level: d.stockOutLevel ?? 0,
       });
     case "shippingDelay":
       return t("qualityCard.details.shippingDelay", {
@@ -102,6 +106,22 @@ const describeKpiDetails = (t: Translate, kpi: QualityKpi) => {
         under: d.underMinimum ?? 0,
         minimum: d.minimum ?? 0,
         published: d.publishedProducts ?? 0,
+      });
+    case "successfulOrders":
+      return t("qualityCard.details.successfulOrders");
+    case "trackingUsage":
+      return t("qualityCard.details.trackingUsage", {
+        tracked: d.tracked ?? 0,
+        shipped: d.shippedOrders ?? 0,
+      });
+    case "responseTime":
+      return t("qualityCard.details.responseTime", {
+        answered: d.answered ?? 0,
+        total: d.conversations ?? 0,
+      });
+    case "cancellationCount":
+      return t("qualityCard.details.cancellationCount", {
+        days: d.periodDays ?? 0,
       });
   }
 };

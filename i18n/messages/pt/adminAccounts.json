@@ -235,6 +235,22 @@
       "minimumStock": {
         "title": "Stock mínimo por produto",
         "description": "Produtos publicados cujo stock está abaixo do mínimo exigido."
+      },
+      "successfulOrders": {
+        "title": "Encomendas processadas com sucesso",
+        "description": "Encomendas entregues e mantidas desde a abertura da loja."
+      },
+      "trackingUsage": {
+        "title": "Rastreio de encomendas",
+        "description": "Parte das encomendas expedidas com número de rastreio."
+      },
+      "responseTime": {
+        "title": "Prazo de resposta",
+        "description": "Prazo mediano da primeira resposta aos compradores; uma conversa sem resposta conta até agora."
+      },
+      "cancellationCount": {
+        "title": "Cancelamentos e reembolsos",
+        "description": "Encomendas canceladas pelo fornecedor ou reembolsadas. Acima do limite, a administração decide o encerramento da loja."
       }
     },
     "check": {
@@ -255,9 +271,13 @@
       "negativeFeedback": "{negative, plural, one {# avaliação negativa} other {# avaliações negativas}} de {total}",
       "responseRate": "{answered, plural, one {# conversa respondida} other {# conversas respondidas}} de {total}",
       "returnRate": "{refunded, plural, one {# reembolso} other {# reembolsos}} de {delivered, plural, one {# encomenda entregue} other {# encomendas entregues}}",
-      "cancellationRate": "{cancelled, plural, one {# cancelamento} other {# cancelamentos}} de {orders, plural, one {# encomenda} other {# encomendas}} · rutura {stockOutRate} ({listings, plural, one {# anúncio} other {# anúncios}})",
+      "cancellationRate": "{cancelled, plural, one {# cancelamento} other {# cancelamentos}} de {orders, plural, one {# encomenda} other {# encomendas}} · rutura {stockOutRate} ({listings, plural, one {# anúncio} other {# anúncios}} abaixo de {level, plural, one {# unidade} other {# unidades}})",
       "shippingDelay": "{onTime} dentro do prazo de {shipped, plural, one {# expedida} other {# expedidas}} · prazo médio {average} (máx. {maxDays} d)",
-      "minimumStock": "{under, plural, one {# produto} other {# produtos}} abaixo de {minimum, plural, one {# unidade} other {# unidades}} de {published, plural, one {# publicado} other {# publicados}}"
+      "minimumStock": "{under, plural, one {# produto} other {# produtos}} abaixo de {minimum, plural, one {# unidade} other {# unidades}} de {published, plural, one {# publicado} other {# publicados}}",
+      "successfulOrders": "encomendas entregues desde a abertura",
+      "trackingUsage": "{tracked} com rastreio de {shipped, plural, one {# expedida} other {# expedidas}}",
+      "responseTime": "{answered, plural, one {# conversa respondida} other {# conversas respondidas}} de {total}",
+      "cancellationCount": "nos últimos {days} dias"
     }
   },
   "qualityPage": {

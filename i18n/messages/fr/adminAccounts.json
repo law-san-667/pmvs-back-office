@@ -235,6 +235,22 @@
       "minimumStock": {
         "title": "Stock minimum par produit",
         "description": "Produits publiés dont le stock est sous le minimum requis."
+      },
+      "successfulOrders": {
+        "title": "Commandes traitées avec succès",
+        "description": "Commandes livrées et conservées depuis l'ouverture de la boutique."
+      },
+      "trackingUsage": {
+        "title": "Suivi des colis",
+        "description": "Part des commandes expédiées avec un numéro de suivi."
+      },
+      "responseTime": {
+        "title": "Délai de réponse",
+        "description": "Délai médian de la première réponse aux acheteurs ; une conversation sans réponse compte jusqu'à maintenant."
+      },
+      "cancellationCount": {
+        "title": "Annulations et remboursements",
+        "description": "Commandes annulées par le fournisseur ou remboursées. Au-delà de la limite, l'administration décide de la fermeture de la boutique."
       }
     },
     "check": {
@@ -255,9 +271,13 @@
       "negativeFeedback": "{negative, plural, one {# avis négatif} other {# avis négatifs}} sur {total}",
       "responseRate": "{answered, plural, one {# conversation répondue} other {# conversations répondues}} sur {total}",
       "returnRate": "{refunded, plural, one {# remboursement} other {# remboursements}} sur {delivered, plural, one {# commande livrée} other {# commandes livrées}}",
-      "cancellationRate": "{cancelled, plural, one {# annulation} other {# annulations}} sur {orders, plural, one {# commande} other {# commandes}} · rupture {stockOutRate} ({listings, plural, one {# annonce} other {# annonces}})",
+      "cancellationRate": "{cancelled, plural, one {# annulation} other {# annulations}} sur {orders, plural, one {# commande} other {# commandes}} · rupture {stockOutRate} ({listings, plural, one {# annonce} other {# annonces}} sous {level, plural, one {# unité} other {# unités}})",
       "shippingDelay": "{onTime} à temps sur {shipped, plural, one {# expédiée} other {# expédiées}} · délai moyen {average} (max {maxDays} j)",
-      "minimumStock": "{under, plural, one {# produit} other {# produits}} sous {minimum, plural, one {# unité} other {# unités}} sur {published, plural, one {# publié} other {# publiés}}"
+      "minimumStock": "{under, plural, one {# produit} other {# produits}} sous {minimum, plural, one {# unité} other {# unités}} sur {published, plural, one {# publié} other {# publiés}}",
+      "successfulOrders": "commandes livrées depuis l'ouverture",
+      "trackingUsage": "{tracked} avec suivi sur {shipped, plural, one {# expédiée} other {# expédiées}}",
+      "responseTime": "{answered, plural, one {# conversation répondue} other {# conversations répondues}} sur {total}",
+      "cancellationCount": "sur les {days} derniers jours"
     }
   },
   "qualityPage": {

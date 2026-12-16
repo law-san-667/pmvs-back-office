@@ -235,6 +235,22 @@
       "minimumStock": {
         "title": "Minimum stock per product",
         "description": "Published products whose stock is below the required minimum."
+      },
+      "successfulOrders": {
+        "title": "Orders processed successfully",
+        "description": "Orders delivered and kept since the shop opened."
+      },
+      "trackingUsage": {
+        "title": "Parcel tracking",
+        "description": "Share of shipped orders with a tracking number."
+      },
+      "responseTime": {
+        "title": "Reply delay",
+        "description": "Median delay of the first reply to buyers; an unanswered conversation counts up to now."
+      },
+      "cancellationCount": {
+        "title": "Cancellations and refunds",
+        "description": "Orders cancelled by the supplier or refunded. Beyond the limit, the admin team decides whether to close the shop."
       }
     },
     "check": {
@@ -255,9 +271,13 @@
       "negativeFeedback": "{negative, plural, one {# negative review} other {# negative reviews}} out of {total}",
       "responseRate": "{answered, plural, one {# conversation answered} other {# conversations answered}} out of {total}",
       "returnRate": "{refunded, plural, one {# refund} other {# refunds}} out of {delivered, plural, one {# delivered order} other {# delivered orders}}",
-      "cancellationRate": "{cancelled, plural, one {# cancellation} other {# cancellations}} out of {orders, plural, one {# order} other {# orders}} · stock-out {stockOutRate} ({listings, plural, one {# listing} other {# listings}})",
+      "cancellationRate": "{cancelled, plural, one {# cancellation} other {# cancellations}} out of {orders, plural, one {# order} other {# orders}} · stock-out {stockOutRate} ({listings, plural, one {# listing} other {# listings}} under {level, plural, one {# unit} other {# units}})",
       "shippingDelay": "{onTime} on time out of {shipped, plural, one {# shipped} other {# shipped}} · average time {average} (max {maxDays} d)",
-      "minimumStock": "{under, plural, one {# product} other {# products}} below {minimum, plural, one {# unit} other {# units}} out of {published, plural, one {# published} other {# published}}"
+      "minimumStock": "{under, plural, one {# product} other {# products}} below {minimum, plural, one {# unit} other {# units}} out of {published, plural, one {# published} other {# published}}",
+      "successfulOrders": "orders delivered since the shop opened",
+      "trackingUsage": "{tracked} tracked out of {shipped, plural, one {# shipped} other {# shipped}}",
+      "responseTime": "{answered, plural, one {# conversation answered} other {# conversations answered}} out of {total}",
+      "cancellationCount": "over the last {days} days"
     }
   },
   "qualityPage": {

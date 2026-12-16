@@ -235,6 +235,22 @@
       "minimumStock": {
         "title": "الحد الأدنى للمخزون لكل منتج",
         "description": "المنتجات المنشورة التي يقل مخزونها عن الحد الأدنى المطلوب."
+      },
+      "successfulOrders": {
+        "title": "الطلبات المعالجة بنجاح",
+        "description": "الطلبات المسلّمة وغير المستردة منذ افتتاح المتجر."
+      },
+      "trackingUsage": {
+        "title": "تتبع الطرود",
+        "description": "نسبة الطلبات المشحونة برقم تتبع."
+      },
+      "responseTime": {
+        "title": "مهلة الرد",
+        "description": "المهلة الوسيطة لأول رد على المشترين؛ المحادثة دون رد تُحتسب حتى الآن."
+      },
+      "cancellationCount": {
+        "title": "الإلغاءات والاستردادات",
+        "description": "الطلبات التي ألغاها المورد أو استُردّت. عند تجاوز الحد، تقرر الإدارة إغلاق المتجر."
       }
     },
     "check": {
@@ -255,9 +271,13 @@
       "negativeFeedback": "{negative, plural, zero {لا تقييمات سلبية} one {تقييم سلبي واحد} two {تقييمان سلبيان} few {# تقييمات سلبية} many {# تقييمًا سلبيًا} other {# تقييم سلبي}} من {total}",
       "responseRate": "{answered, plural, zero {لا محادثات تم الرد عليها} one {محادثة واحدة تم الرد عليها} two {محادثتان تم الرد عليهما} few {# محادثات تم الرد عليها} many {# محادثة تم الرد عليها} other {# محادثة تم الرد عليها}} من {total}",
       "returnRate": "{refunded, plural, zero {لا استردادات} one {استرداد واحد} two {استردادان} few {# استردادات} many {# استردادًا} other {# استرداد}} من {delivered, plural, zero {لا طلبات مسلَّمة} one {طلب واحد مسلَّم} two {طلبين مسلَّمين} few {# طلبات مسلَّمة} many {# طلبًا مسلَّمًا} other {# طلب مسلَّم}}",
-      "cancellationRate": "{cancelled, plural, zero {لا إلغاءات} one {إلغاء واحد} two {إلغاءان} few {# إلغاءات} many {# إلغاءً} other {# إلغاء}} من {orders, plural, zero {لا طلبات} one {طلب واحد} two {طلبين} few {# طلبات} many {# طلبًا} other {# طلب}} · نفاد المخزون {stockOutRate} ({listings, plural, zero {لا إعلانات} one {إعلان واحد} two {إعلانان} few {# إعلانات} many {# إعلانًا} other {# إعلان}})",
+      "cancellationRate": "{cancelled} إلغاء من أصل {orders} طلب · نفاد المخزون {stockOutRate} ({listings} إعلان تحت {level} وحدة)",
       "shippingDelay": "{onTime} في الموعد من {shipped, plural, zero {لا طلبات مشحونة} one {طلب واحد مشحون} two {طلبين مشحونين} few {# طلبات مشحونة} many {# طلبًا مشحونًا} other {# طلب مشحون}} · متوسط المهلة {average} (الحد الأقصى {maxDays} ي)",
-      "minimumStock": "{under, plural, zero {لا منتجات} one {منتج واحد} two {منتجان} few {# منتجات} many {# منتجًا} other {# منتج}} دون {minimum, plural, zero {صفر وحدات} one {وحدة واحدة} two {وحدتين} few {# وحدات} many {# وحدةً} other {# وحدة}} من {published, plural, zero {لا منتجات منشورة} one {منتج واحد منشور} two {منتجين منشورين} few {# منتجات منشورة} many {# منتجًا منشورًا} other {# منتج منشور}}"
+      "minimumStock": "{under, plural, zero {لا منتجات} one {منتج واحد} two {منتجان} few {# منتجات} many {# منتجًا} other {# منتج}} دون {minimum, plural, zero {صفر وحدات} one {وحدة واحدة} two {وحدتين} few {# وحدات} many {# وحدةً} other {# وحدة}} من {published, plural, zero {لا منتجات منشورة} one {منتج واحد منشور} two {منتجين منشورين} few {# منتجات منشورة} many {# منتجًا منشورًا} other {# منتج منشور}}",
+      "successfulOrders": "طلبات مسلّمة منذ الافتتاح",
+      "trackingUsage": "{tracked} مع تتبع من أصل {shipped} مشحونة",
+      "responseTime": "{answered} محادثة تم الرد عليها من أصل {total}",
+      "cancellationCount": "خلال آخر {days} يومًا"
     }
   },
   "qualityPage": {

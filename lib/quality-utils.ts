@@ -60,6 +60,42 @@ export const QUALITY_THRESHOLD_FIELDS: Array<{
     unit: "jours",
     hint: "Période sur laquelle les indicateurs sont calculés.",
   },
+  {
+    key: "minSuccessfulOrders",
+    label: "Commandes traitées avec succès",
+    unit: "commandes",
+    hint: "Commandes livrées et conservées depuis l'ouverture de la boutique.",
+  },
+  {
+    key: "minTrackingRate",
+    label: "Utilisation du suivi des colis",
+    unit: "%",
+    hint: "Commandes expédiées avec un numéro de suivi.",
+  },
+  {
+    key: "maxResponseHours",
+    label: "Délai de réponse maximal",
+    unit: "heures",
+    hint: "Délai médian de la première réponse du fournisseur à un acheteur.",
+  },
+  {
+    key: "maxCancellations",
+    label: "Annulations et remboursements maximum",
+    unit: "commandes",
+    hint: "Au-delà, l'administration est alertée pour décider de la fermeture de la boutique.",
+  },
+  {
+    key: "cancellationPeriodDays",
+    label: "Période de comptage des annulations",
+    unit: "jours",
+    hint: "Période sur laquelle les annulations et remboursements sont comptés.",
+  },
+  {
+    key: "stockOutLevelPercent",
+    label: "Seuil de rupture de stock",
+    unit: "%",
+    hint: "Un produit est en rupture sous cette part du stock minimum.",
+  },
 ];
 
 export const scoreClass = (score: number) =>

@@ -170,6 +170,12 @@ export type QualityThresholds = {
   minOnTimeShippingRate: number;
   minStockPerProduct: number;
   evaluationWindowDays: number;
+  minSuccessfulOrders: number;
+  minTrackingRate: number;
+  maxResponseHours: number;
+  maxCancellations: number;
+  cancellationPeriodDays: number;
+  stockOutLevelPercent: number;
 };
 
 export type QualityThresholdsResponse = {
@@ -183,7 +189,11 @@ export type QualityKpiKey =
   | "returnRate"
   | "cancellationRate"
   | "shippingDelay"
-  | "minimumStock";
+  | "minimumStock"
+  | "successfulOrders"
+  | "trackingUsage"
+  | "responseTime"
+  | "cancellationCount";
 
 export type QualityCheckKey =
   | "prohibitedProductsEnforced"
@@ -193,7 +203,7 @@ export type QualityCheckKey =
 export type QualityKpi = {
   key: QualityKpiKey;
   value: number | null;
-  unit: "percent" | "days" | "count";
+  unit: "percent" | "days" | "hours" | "count";
   threshold: number;
   direction: "max" | "min";
   /** null = not enough data to judge. */

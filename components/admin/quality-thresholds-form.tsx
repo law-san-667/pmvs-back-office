@@ -22,10 +22,12 @@ import { Controller, useForm, type Resolver } from "react-hook-form";
  * The norms every supplier is measured against. Changing them re-scores
  * everyone on the next computation; certifications already granted stay.
  */
-const UNIT_KEYS: Record<string, "percent" | "days" | "units"> = {
+const UNIT_KEYS: Record<string, "percent" | "days" | "units" | "hours" | "orders"> = {
   "%": "percent",
   jours: "days",
   unités: "units",
+  heures: "hours",
+  commandes: "orders",
 };
 
 export function QualityThresholdsForm() {
@@ -110,7 +112,7 @@ export function QualityThresholdsForm() {
                           disabled={update.isPending}
                           className="h-9"
                         />
-                        <span className="text-muted-foreground w-12 shrink-0 text-xs">
+                        <span className="text-muted-foreground min-w-12 shrink-0 text-xs">
                           {t(`units.${UNIT_KEYS[field.unit]}`)}
                         </span>
                       </div>

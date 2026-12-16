@@ -25,6 +25,7 @@ export const notificationHref = (link: string | null) => {
   if (section === "compliance") return "/dashboard/documents";
   if (section === "compliance-review") return "/dashboard/admin/compliance";
   if (section === "monitoring") return "/dashboard/admin/monitoring";
+  if (section === "quality-review" && id) return `/dashboard/admin/businesses/${id}`;
   return null;
 };
 
